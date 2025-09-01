@@ -1,0 +1,87 @@
+
+* {
+  box-sizing: border-box;
+}
+
+.container {
+    min-height: 100vh;
+}
+
+.cta__close {
+    cursor: pointer;
+    position: absolute;
+    top: -10px;
+    right: -8px;
+}
+
+.cta__close__icon::before {
+    overflow: hidden;
+    background-color: #fff;
+    color: #595959;
+    font-size: 20px;
+}
+
+.cta__close__icon:hover::before {
+    opacity: 0.9;
+}
+
+.cta__wrapper {
+    position: relative;
+    display: flex;
+    flex-flow: column nowrap;
+    gap: 5px;
+    border: 2px solid #025c93;
+    padding: 12px;
+    border-radius: 15px;
+}
+
+.cta__wrapper > div {
+    flex-basis: 50%;
+}
+
+.cta__button {
+    min-height: 50px;
+    height: 100%;
+    cursor: pointer;
+    display: flex;
+    flex-flow: row nowrap;
+    justify-content: center;
+    align-items: center;
+    text-decoration: none;
+    column-gap: 5px;
+    text-align: center;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    padding: 5px 10px;
+    font-size: 14px;
+}
+
+.cta__button:hover {
+    opacity: 0.9;
+}
+
+.cta__button > i {
+    padding-right: 20px;
+    font-size: 20px;
+}
+
+.cta__button--bg-green {
+    background-color: #06C755;
+    color: #fff;
+}
+
+.cta__button--bg-gray {
+    background-color: #595959;
+    color: #fff;
+}
+
+@media (min-width: 768px) {
+    .cta__wrapper {
+        max-width: 500px;
+        flex-flow: row nowrap;
+    }
+
+    .cta__button {
+        font-size: 16px;
+    }
+}
